@@ -26,6 +26,13 @@ I work on research while exploring AI agents, model applications, and developer 
 
 **AI Agent** · **科研与 AI / AI for Research** · **开发者工具 / Developer Tools** · **高效工作流 / Productive Workflows**
 
+### 我在做的 · What I'm Building
+
+**[Anna](https://github.com/YuanyuanMa03/anna)** — 住在你桌面上的数字生命，你的真诚伙伴。  
+**[Anna](https://github.com/YuanyuanMa03/anna)** — A digital life on your desktop, and an honest companion.
+
+[官网 / Website ↗](https://anna.mayuanyuan.top) · [在线体验（魔搭）/ Try it online ↗](https://modelscope.cn/studios/mayy101184/anna)
+
 ### 技术栈 · Tech Stack
 
 <p align="center">
