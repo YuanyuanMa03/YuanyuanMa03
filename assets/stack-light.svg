@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" width="1200" height="172" role="img" aria-label="Technical Architecture and Stack Matrix">
+  
+  <g transform="translate(0, 0)">
+    <clipPath id="colClip0">
+      <rect x="1" y="1" width="286" height="170" rx="14"/>
+    </clipPath>
+    <g clip-path="url(#colClip0)">
+      <rect x="1" y="1" width="286" height="170" fill="#FFFFFF"/>
+      <rect x="1" y="1" width="286" height="3" fill="#0284C7" opacity="0.9"/>
+      <circle cx="24" cy="30" r="3.5" fill="#0284C7"/>
+      <text x="36" y="34" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0F172A">01 // LANGUAGES</text>
+      <line x1="20" y1="45" x2="268" y2="45" stroke="#E5ECF4" stroke-width="1"/>
+      
+      <g transform="translate(20, 58)">
+        <rect x="0" y="0" width="82" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="41.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Python</text>
+      </g>
+      <g transform="translate(110, 58)">
+        <rect x="0" y="0" width="104" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="52.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">TypeScript</text>
+      </g>
+      <g transform="translate(222, 58)">
+        <rect x="0" y="0" width="46" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="23.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Go</text>
+      </g>
+      <g transform="translate(20, 92)">
+        <rect x="0" y="0" width="104" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="52.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">JavaScript</text>
+      </g>
+      <g transform="translate(132, 92)">
+        <rect x="0" y="0" width="82" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="41.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">C / C++</text>
+      </g>
+      <g transform="translate(222, 92)">
+        <rect x="0" y="0" width="46" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="23.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">R</text>
+      </g>
+      <g transform="translate(20, 126)">
+        <rect x="0" y="0" width="114" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="57.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Bash / Zsh</text>
+      </g>
+      <g transform="translate(142, 126)">
+        <rect x="0" y="0" width="84" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="42.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">LaTeX</text>
+      </g>
+    </g>
+    <rect x="1" y="1" width="286" height="170" rx="14" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(304, 0)">
+    <clipPath id="colClip1">
+      <rect x="1" y="1" width="286" height="170" rx="14"/>
+    </clipPath>
+    <g clip-path="url(#colClip1)">
+      <rect x="1" y="1" width="286" height="170" fill="#FFFFFF"/>
+      <rect x="1" y="1" width="286" height="3" fill="#059669" opacity="0.9"/>
+      <circle cx="24" cy="30" r="3.5" fill="#059669"/>
+      <text x="36" y="34" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0F172A">02 // AI &amp; AGENTS</text>
+      <line x1="20" y1="45" x2="268" y2="45" stroke="#E5ECF4" stroke-width="1"/>
+      
+      <g transform="translate(20, 58)">
+        <rect x="0" y="0" width="142" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="71.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Agent Harnesses</text>
+      </g>
+      <g transform="translate(170, 58)">
+        <rect x="0" y="0" width="68" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="34.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">MCP</text>
+      </g>
+      <g transform="translate(20, 92)">
+        <rect x="0" y="0" width="94" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="47.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">PyTorch</text>
+      </g>
+      <g transform="translate(122, 92)">
+        <rect x="0" y="0" width="108" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="54.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Apple MLX</text>
+      </g>
+      <g transform="translate(20, 126)">
+        <rect x="0" y="0" width="112" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="56.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">LoRA / SFT</text>
+      </g>
+      <g transform="translate(140, 126)">
+        <rect x="0" y="0" width="104" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="52.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">LLM Evals</text>
+      </g>
+    </g>
+    <rect x="1" y="1" width="286" height="170" rx="14" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(608, 0)">
+    <clipPath id="colClip2">
+      <rect x="1" y="1" width="286" height="170" rx="14"/>
+    </clipPath>
+    <g clip-path="url(#colClip2)">
+      <rect x="1" y="1" width="286" height="170" fill="#FFFFFF"/>
+      <rect x="1" y="1" width="286" height="3" fill="#7C3AED" opacity="0.9"/>
+      <circle cx="24" cy="30" r="3.5" fill="#7C3AED"/>
+      <text x="36" y="34" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0F172A">03 // SCIENCE &amp; SIM</text>
+      <line x1="20" y1="45" x2="268" y2="45" stroke="#E5ECF4" stroke-width="1"/>
+      
+      <g transform="translate(20, 58)">
+        <rect x="0" y="0" width="118" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="59.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Crop Models</text>
+      </g>
+      <g transform="translate(146, 58)">
+        <rect x="0" y="0" width="84" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="42.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">APSIM</text>
+      </g>
+      <g transform="translate(20, 92)">
+        <rect x="0" y="0" width="116" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="58.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Process Sim</text>
+      </g>
+      <g transform="translate(144, 92)">
+        <rect x="0" y="0" width="86" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="43.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">NumPy</text>
+      </g>
+      <g transform="translate(20, 126)">
+        <rect x="0" y="0" width="116" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="58.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Sci-Figures</text>
+      </g>
+      <g transform="translate(144, 126)">
+        <rect x="0" y="0" width="108" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="54.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">AI4Science</text>
+      </g>
+    </g>
+    <rect x="1" y="1" width="286" height="170" rx="14" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(912, 0)">
+    <clipPath id="colClip3">
+      <rect x="1" y="1" width="286" height="170" rx="14"/>
+    </clipPath>
+    <g clip-path="url(#colClip3)">
+      <rect x="1" y="1" width="286" height="170" fill="#FFFFFF"/>
+      <rect x="1" y="1" width="286" height="3" fill="#D97706" opacity="0.9"/>
+      <circle cx="24" cy="30" r="3.5" fill="#D97706"/>
+      <text x="36" y="34" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0F172A">04 // SYSTEMS &amp; EDGE</text>
+      <line x1="20" y1="45" x2="268" y2="45" stroke="#E5ECF4" stroke-width="1"/>
+      
+      <g transform="translate(20, 58)">
+        <rect x="0" y="0" width="92" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="46.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Node.js</text>
+      </g>
+      <g transform="translate(120, 58)">
+        <rect x="0" y="0" width="122" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="61.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">React / Vite</text>
+      </g>
+      <g transform="translate(20, 92)">
+        <rect x="0" y="0" width="86" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="43.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Docker</text>
+      </g>
+      <g transform="translate(114, 92)">
+        <rect x="0" y="0" width="112" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="56.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Cloudflare</text>
+      </g>
+      <g transform="translate(20, 126)">
+        <rect x="0" y="0" width="78" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="39.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Linux</text>
+      </g>
+      <g transform="translate(106, 126)">
+        <rect x="0" y="0" width="142" height="26" rx="6" fill="#EFF4FA" stroke="#E5ECF4" stroke-width="1"/>
+        <text x="71.0" y="17" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">STM32 / M5Stack</text>
+      </g>
+    </g>
+    <rect x="1" y="1" width="286" height="170" rx="14" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
+  </g>
+</svg>

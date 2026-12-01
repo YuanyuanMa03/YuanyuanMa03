@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 364" width="1200" height="364" role="img" aria-label="Profile Terminal and Live GitHub Telemetry">
+  <defs>
+    <linearGradient id="sparkStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#00FF9D"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <clipPath id="leftCardClip">
+      <rect x="1" y="1" width="630" height="362" rx="16"/>
+    </clipPath>
+    <clipPath id="langBarClip">
+      <rect x="674" y="310" width="500" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes blink { 0%, 62% { opacity: 1; } 63%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .cursor { animation: blink 1.15s step-end infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  </style>
+
+  <!-- LEFT PANEL: Terminal Profile -->
+  <g clip-path="url(#leftCardClip)">
+    <rect x="1" y="1" width="630" height="362" fill="#0D1320"/>
+    <rect x="1" y="1" width="630" height="40" fill="#101726"/>
+    <line x1="1" y1="41" x2="631" y2="41" stroke="#1E2A40" stroke-width="1"/>
+
+    <!-- Window traffic lights -->
+    <circle cx="24" cy="21" r="5" fill="#FF5F56" opacity="0.88"/>
+    <circle cx="42" cy="21" r="5" fill="#FFBD2E" opacity="0.88"/>
+    <circle cx="60" cy="21" r="5" fill="#27C93F" opacity="0.88"/>
+    <text x="316" y="25" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#667892">yuanyuan@nanjing — zsh — profile.yaml</text>
+
+    <!-- Command prompt -->
+    <text x="28" y="76" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#00FF9D">❯</text>
+    <text x="46" y="76" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" fill="#F0F6FC">whoami --verbose</text>
+
+    <!-- Profile key-value rows -->
+    
+    <text x="28" y="114" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">identity</text>
+    <text x="128" y="114" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="114" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#F0F6FC">Yuanyuan Ma (YYMa)</text>
+    <text x="28" y="143" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">role</text>
+    <text x="128" y="143" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="143" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#F0F6FC">M.S. Candidate · Nanjing Agricultural Univ.</text>
+    <text x="28" y="172" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">research</text>
+    <text x="128" y="172" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="172" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00FF9D">Smart Agriculture · Crop Process Models</text>
+    <text x="28" y="201" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">building</text>
+    <text x="128" y="201" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="201" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00E5FF">AI Agents · Harnesses · Research Software</text>
+    <text x="28" y="230" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">flagship</text>
+    <text x="128" y="230" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="230" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#F0F6FC">academic-research-skills · GitPulse · Anna</text>
+    <text x="28" y="259" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">hardware</text>
+    <text x="128" y="259" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="259" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#9FB0C7">Apple Silicon (MLX) · M5Stack · STM32</text>
+    <text x="28" y="288" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#00E5FF">off_duty</text>
+    <text x="128" y="288" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#667892">:</text>
+    <text x="146" y="288" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" fill="#9FB0C7">Fitness · Cycling · K-Pop (NewJeans × XG)</text>
+
+    <!-- Bottom prompt + ready status -->
+    <line x1="28" y1="306" x2="604" y2="306" stroke="#172235" stroke-width="1" stroke-dasharray="3 5"/>
+    <text x="28" y="336" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#00FF9D">❯</text>
+    <text x="46" y="336" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#667892">status:</text>
+    <text x="108" y="336" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#00FF9D">OPEN TO RESEARCH &amp; OPEN-SOURCE COLLAB</text>
+    <rect class="cursor" x="394" y="323" width="8" height="15" rx="1.5" fill="#00E5FF"/>
+  </g>
+  <rect x="1" y="1" width="630" height="362" rx="16" fill="none" stroke="#1E2A40" stroke-width="1.2"/>
+
+  <!-- RIGHT PANEL: Live GitHub Telemetry -->
+  <rect x="649" y="1" width="550" height="362" rx="16" fill="#0D1320" stroke="#1E2A40" stroke-width="1.2"/>
+
+  <!-- Panel Header -->
+  <circle class="pulse" cx="680" cy="27" r="4" fill="#00E5FF"/>
+  <text x="694" y="31" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#F0F6FC">LIVE GITHUB TELEMETRY</text>
+  <text x="1174" y="31" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#667892">SYNC 2026-12-01</text>
+  <line x1="674" y1="48" x2="1174" y2="48" stroke="#172235" stroke-width="1"/>
+
+  <!-- 2x2 KPI Grid -->
+  
+    <g transform="translate(674, 64)">
+      <rect x="0" y="0" width="244" height="58" rx="10" fill="#121A2B" stroke="#172235" stroke-width="1"/>
+      <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#667892">CONTRIBUTIONS (1Y)</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#00FF9D">1,171</text>
+    </g>
+    <g transform="translate(930, 64)">
+      <rect x="0" y="0" width="244" height="58" rx="10" fill="#121A2B" stroke="#172235" stroke-width="1"/>
+      <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#667892">TOTAL STARS</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#00E5FF">167</text>
+    </g>
+    <g transform="translate(674, 132)">
+      <rect x="0" y="0" width="244" height="58" rx="10" fill="#121A2B" stroke="#172235" stroke-width="1"/>
+      <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#667892">PUBLIC REPOS</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">34</text>
+    </g>
+    <g transform="translate(930, 132)">
+      <rect x="0" y="0" width="244" height="58" rx="10" fill="#121A2B" stroke="#172235" stroke-width="1"/>
+      <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#667892">PULL REQUESTS (1Y)</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#A78BFA">104</text>
+    </g>
+
+  <!-- 24-Week Contribution Sparkline -->
+  <text x="674" y="213" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#667892">ACTIVITY PULSE · LAST 24 WEEKS</text>
+  <text x="1174" y="213" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#00E5FF">PEAK 145/WK</text>
+  <rect x="674" y="222" width="500" height="56" rx="8" fill="#121A2B" stroke="#172235" stroke-width="1"/>
+  <line x1="680" y1="274" x2="1168" y2="274" stroke="#1E2A40" stroke-width="1" stroke-dasharray="2 4"/>
+  <path d="M 676.0 265.3 C 686.8 265.3, 686.8 270.0, 697.6 270.0 C 708.3 270.0, 708.3 270.0, 719.1 270.0 C 729.9 270.0, 729.9 269.2, 740.7 269.2 C 751.5 269.2, 751.5 252.1, 762.3 252.1 C 773.0 252.1, 773.0 270.0, 783.8 270.0 C 794.6 270.0, 794.6 269.4, 805.4 269.4 C 816.2 269.4, 816.2 264.8, 827.0 264.8 C 837.7 264.8, 837.7 266.1, 848.5 266.1 C 859.3 266.1, 859.3 269.7, 870.1 269.7 C 880.9 269.7, 880.9 269.4, 891.7 269.4 C 902.4 269.4, 902.4 252.3, 913.2 252.3 C 924.0 252.3, 924.0 258.7, 934.8 258.7 C 945.6 258.7, 945.6 248.5, 956.3 248.5 C 967.1 248.5, 967.1 264.8, 977.9 264.8 C 988.7 264.8, 988.7 266.1, 999.5 266.1 C 1010.3 266.1, 1010.3 257.9, 1021.0 257.9 C 1031.8 257.9, 1031.8 249.3, 1042.6 249.3 C 1053.4 249.3, 1053.4 258.1, 1064.2 258.1 C 1075.0 258.1, 1075.0 230.0, 1085.7 230.0 C 1096.5 230.0, 1096.5 266.7, 1107.3 266.7 C 1118.1 266.7, 1118.1 265.6, 1128.9 265.6 C 1139.7 265.6, 1139.7 261.2, 1150.4 261.2 C 1161.2 261.2, 1161.2 268.1, 1172.0 268.1 L 1172.0 274.0 L 676.0 274.0 Z" fill="url(#sparkFill)"/>
+  <path d="M 676.0 265.3 C 686.8 265.3, 686.8 270.0, 697.6 270.0 C 708.3 270.0, 708.3 270.0, 719.1 270.0 C 729.9 270.0, 729.9 269.2, 740.7 269.2 C 751.5 269.2, 751.5 252.1, 762.3 252.1 C 773.0 252.1, 773.0 270.0, 783.8 270.0 C 794.6 270.0, 794.6 269.4, 805.4 269.4 C 816.2 269.4, 816.2 264.8, 827.0 264.8 C 837.7 264.8, 837.7 266.1, 848.5 266.1 C 859.3 266.1, 859.3 269.7, 870.1 269.7 C 880.9 269.7, 880.9 269.4, 891.7 269.4 C 902.4 269.4, 902.4 252.3, 913.2 252.3 C 924.0 252.3, 924.0 258.7, 934.8 258.7 C 945.6 258.7, 945.6 248.5, 956.3 248.5 C 967.1 248.5, 967.1 264.8, 977.9 264.8 C 988.7 264.8, 988.7 266.1, 999.5 266.1 C 1010.3 266.1, 1010.3 257.9, 1021.0 257.9 C 1031.8 257.9, 1031.8 249.3, 1042.6 249.3 C 1053.4 249.3, 1053.4 258.1, 1064.2 258.1 C 1075.0 258.1, 1075.0 230.0, 1085.7 230.0 C 1096.5 230.0, 1096.5 266.7, 1107.3 266.7 C 1118.1 266.7, 1118.1 265.6, 1128.9 265.6 C 1139.7 265.6, 1139.7 261.2, 1150.4 261.2 C 1161.2 261.2, 1161.2 268.1, 1172.0 268.1" fill="none" stroke="url(#sparkStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="pulse" cx="1172.0" cy="268.1" r="4" fill="#00FF9D"/>
+  <circle cx="1172.0" cy="268.1" r="8" fill="#00FF9D" opacity="0.22"/>
+
+  <!-- Language Footprint Bar -->
+  <text x="674" y="301" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#667892">LANGUAGE FOOTPRINT (REPO-BALANCED)</text>
+  <g clip-path="url(#langBarClip)">
+    <rect x="674.0" y="310" width="259.0" height="8" fill="#3B82F6"/><rect x="933.0" y="310" width="85.5" height="8" fill="#06B6D4"/><rect x="1018.5" y="310" width="65.5" height="8" fill="#EAB308"/><rect x="1084.0" y="310" width="28.5" height="8" fill="#EC4899"/><rect x="1112.5" y="310" width="61.5" height="8" fill="#8B5CF6"/>
+  </g>
+  
+    <circle cx="678.0" cy="338" r="3.5" fill="#3B82F6"/>
+    <text x="686.0" y="342" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#9FB0C7">Python <tspan fill="#667892">52%</tspan></text>
+    <circle cx="775.9" cy="338" r="3.5" fill="#06B6D4"/>
+    <text x="783.9" y="342" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#9FB0C7">TypeScript <tspan fill="#667892">17%</tspan></text>
+    <circle cx="899.0" cy="338" r="3.5" fill="#EAB308"/>
+    <text x="907.0" y="342" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#9FB0C7">JavaScript <tspan fill="#667892">13%</tspan></text>
+    <circle cx="1022.0" cy="338" r="3.5" fill="#EC4899"/>
+    <text x="1030.0" y="342" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#9FB0C7">C/C++ <tspan fill="#667892">6%</tspan></text>
+    <circle cx="1107.3" cy="338" r="3.5" fill="#8B5CF6"/>
+    <text x="1115.3" y="342" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#9FB0C7">Other <tspan fill="#667892">12%</tspan></text>
+</svg>

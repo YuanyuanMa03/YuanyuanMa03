@@ -1,53 +1,110 @@
 <div align="center">
 
-# 马远远 · Yuanyuan Ma
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Yuanyuan Ma — Building AI agents, developer tools & scientific software" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-**把 AI 变成真正能做事的工具。**  
-**Building AI into tools that get things done.**
+<br/>
 
-来自中国江苏南京 · 南京农业大学硕士研究生  
-From Nanjing, Jiangsu, China · Master's student at Nanjing Agricultural University
-
-[个人主页 / Personal Website · mayuanyuan.top ↗](https://mayuanyuan.top)
+<a href="https://mayuanyuan.top"><img src="https://img.shields.io/badge/WEB-mayuanyuan.top-0D1320?style=for-the-badge&logo=safari&logoColor=00E5FF&labelColor=131D31" alt="Website"/></a>
+&nbsp;
+<a href="https://x.com/yuanyuan011x"><img src="https://img.shields.io/badge/@yuanyuan011x-0D1320?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=131D31" alt="X"/></a>
+&nbsp;
+<a href="https://anna.mayuanyuan.top"><img src="https://img.shields.io/badge/ANNA-AI%20Companion-0D1320?style=for-the-badge&logo=githubcopilot&logoColor=00FF9D&labelColor=131D31" alt="Anna"/></a>
+&nbsp;
+<a href="mailto:yym290552@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Connect-0D1320?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=131D31" alt="Email"/></a>
 
 </div>
 
----
+<br/>
 
-### 关于我 · About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+  <img alt="Profile Terminal & Live GitHub Telemetry" src="./assets/telemetry-dark.svg" width="100%">
+</picture>
 
-你好，我是远远，来自南京，目前在南京农业大学读硕士。  
-Hi, I'm Yuanyuan, from Nanjing and currently pursuing a master's degree at Nanjing Agricultural University.
+<br/>
 
-平时一边做科研，一边探索 AI Agent、模型应用和开发工具。我喜欢把新想法落到代码里，做成真正能用的东西，也会记录一路上的尝试与收获。  
-I work on research while exploring AI agents, model applications, and developer tools. I enjoy turning ideas into useful software and sharing what I learn along the way.
+### `01 // SELECTED SYSTEMS`
 
-### 我关注的方向 · What I Explore
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YuanyuanMa03/academic-research-skills">academic-research-skills</a></strong>
+      &nbsp;<code>Python</code>&nbsp;<code><!-- STAR:academic-research-skills -->★ 80<!-- /STAR:academic-research-skills --></code><br/>
+      <sub>End-to-end AI agent skills for literature search (Google Scholar / CNKI), citation tracking, paper retrieval, and Nature-grade scientific writing.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YuanyuanMa03/GitPulse">GitPulse</a></strong>
+      &nbsp;<code>JavaScript</code>&nbsp;<code><!-- STAR:GitPulse -->★ 28<!-- /STAR:GitPulse --></code>&nbsp;·&nbsp;<a href="https://gitpulse-orpin.vercel.app/">Live ↗</a><br/>
+      <sub>Real-time open-source pulse radar surfacing trending GitHub repositories, breakout momentum, and developer signal.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YuanyuanMa03/anna">Anna</a></strong>
+      &nbsp;<code>TypeScript</code>&nbsp;<code><!-- STAR:anna -->★ 1<!-- /STAR:anna --></code>&nbsp;·&nbsp;<a href="https://anna.mayuanyuan.top">Website ↗</a><br/>
+      <sub>A Live2D digital life &amp; honest desktop coding companion with memory, OS sandbox isolation, and Claude Code / Codex delegation.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YuanyuanMa03/awesome-crop-models">awesome-crop-models</a></strong>
+      &nbsp;<code>Python</code>&nbsp;<code><!-- STAR:awesome-crop-models -->★ 7<!-- /STAR:awesome-crop-models --></code>&nbsp;·&nbsp;<a href="https://yuanyuanma03.github.io/awesome-crop-models/">Portal ↗</a><br/>
+      <sub>Curated, auto-refreshed catalog of open-source crop &amp; agricultural process simulation models across the GitHub ecosystem.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YuanyuanMa03/xcoder">xcoder</a></strong>
+      &nbsp;<code>TypeScript</code>&nbsp;<code><!-- STAR:xcoder -->★ 6<!-- /STAR:xcoder --></code><br/>
+      <sub>AI coding CLI built to push beyond the boundary between human engineering intent and autonomous execution.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YuanyuanMa03/TraceGPT">TraceGPT</a></strong>
+      &nbsp;<code>Python</code>&nbsp;<code><!-- STAR:TraceGPT -->★ 3<!-- /STAR:TraceGPT --></code>&nbsp;·&nbsp;<a href="https://yuanyuanma03.github.io/TraceGPT/">Docs ↗</a><br/>
+      <sub>Calculator-verifiable Transformer learning framework implemented in pure NumPy — zero PyTorch, full mathematical transparency.</sub>
+    </td>
+  </tr>
+</table>
 
-**AI Agent** · **科研与 AI / AI for Research** · **开发者工具 / Developer Tools** · **高效工作流 / Productive Workflows**
+<details>
+<summary><code>+ MORE TOOLS, RESEARCH &amp; HARDWARE EXPERIMENTS</code></summary>
+<br/>
 
-### 我在做的 · What I'm Building
+| Project | Stack | Focus |
+| :--- | :---: | :--- |
+| **[a-simple-crop-model](https://github.com/YuanyuanMa03/a-simple-crop-model)** | `HTML` · `<!-- STAR:a-simple-crop-model -->★ 5<!-- /STAR:a-simple-crop-model -->` | Clean mechanistic process-based crop growth simulation model |
+| **[MiMo-CardClaw](https://github.com/YuanyuanMa03/MiMo-CardClaw)** | `C++` · `<!-- STAR:MiMo-CardClaw -->★ 3<!-- /STAR:MiMo-CardClaw -->` | Standalone AI assistant firmware for M5Stack Cardputer |
+| **[dsh-funnel](https://github.com/YuanyuanMa03/dsh-funnel)** | `JavaScript` · `<!-- STAR:dsh-funnel -->★ 2<!-- /STAR:dsh-funnel -->` | Context-curation funnel shrinking model tool views by ~24× |
+| **[cot-lint](https://github.com/YuanyuanMa03/cot-lint)** | `JavaScript` · `<!-- STAR:cot-lint -->★ 2<!-- /STAR:cot-lint -->` | Linter catching leaked AI chain-of-thought residue in repos |
+| **[topfig-skill](https://github.com/YuanyuanMa03/topfig-skill)** | `Python` | Reproducible scientific figure synthesis (PDF / SVG / PNG) for research agents |
+| **[gitai](https://github.com/YuanyuanMa03/gitai)** | `Go` · `<!-- STAR:gitai -->★ 2<!-- /STAR:gitai -->` | AI-native version control treating prompts as first-class citizens alongside code |
+| **[handrolled-llm](https://github.com/YuanyuanMa03/handrolled-llm)** | `Python` | From-scratch NumPy LLM curriculum — pretraining, LoRA, DPO, GRPO &amp; inference |
 
-**[Anna](https://github.com/YuanyuanMa03/anna)** — 住在你桌面上的数字生命，你的真诚伙伴。  
-**[Anna](https://github.com/YuanyuanMa03/anna)** — A digital life on your desktop, and an honest companion.
+</details>
 
-[官网 / Website ↗](https://anna.mayuanyuan.top) · [在线体验（魔搭）/ Try it online ↗](https://modelscope.cn/studios/mayy101184/anna)
+<br/>
 
-### 技术栈 · Tech Stack
+### `02 // ARCHITECTURE & STACK`
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,go,pytorch,docker,git,linux,vscode&perline=8&theme=light" alt="Python, TypeScript, Go, PyTorch, Docker, Git, Linux, Visual Studio Code">
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Technical Architecture & Stack Matrix" src="./assets/stack-dark.svg" width="100%">
+</picture>
 
----
+<br/>
 
 <div align="center">
 
-**持续好奇，认真创造。**  
-**Stay curious. Keep building.**
-
-更多关于我 · More about me: [mayuanyuan.top](https://mayuanyuan.top)
+<a href="https://mayuanyuan.top">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img alt="Stay Curious · Keep Shipping — mayuanyuan.top" src="./assets/footer-dark.svg" width="100%">
+  </picture>
+</a>
 
 </div>
