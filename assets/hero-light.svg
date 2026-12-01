@@ -35,113 +35,101 @@
     @keyframes haloRing { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.4); opacity: 0; } }
     @keyframes blink { 0%, 62% { opacity: 1; } 63%, 100% { opacity: 0; } }
     @keyframes coreBreathe { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.55; } }
-    .ring-outer { transform-origin: 984px 168px; animation: spinSlow 42s linear infinite; }
-    .ring-mid { transform-origin: 984px 168px; animation: spinRev 28s linear infinite; }
-    .orbit-a { transform-origin: 984px 168px; animation: spinSlow 14s linear infinite; }
-    .orbit-b { transform-origin: 984px 168px; animation: spinRev 19s linear infinite; }
+    .ring-outer { transform-origin: 0px 0px; animation: spinSlow 42s linear infinite; }
+    .ring-mid { transform-origin: 0px 0px; animation: spinRev 28s linear infinite; }
+    .orbit-a { transform-origin: 0px 0px; animation: spinSlow 14s linear infinite; }
+    .orbit-b { transform-origin: 0px 0px; animation: spinRev 19s linear infinite; }
     .status-dot { animation: pulseDot 2.2s ease-in-out infinite; }
-    .status-halo { transform-origin: 65px 46px; animation: haloRing 2.2s ease-out infinite; }
+    .status-halo { transform-origin: 0px 0px; animation: haloRing 2.2s ease-out infinite; }
     .cursor { animation: blink 1.15s step-end infinite; }
     .hex-core { animation: coreBreathe 3.6s ease-in-out infinite; }
   </style>
 
   <g clip-path="url(#heroClip)">
-    <!-- Base canvas & blueprint grid -->
     <rect x="0" y="0" width="1200" height="300" fill="#F8FAFC"/>
     <rect x="0" y="0" width="1200" height="300" fill="url(#gridPat)"/>
 
-    <!-- Ambient glows -->
     <circle cx="984" cy="168" r="250" fill="url(#orbGlow)"/>
     <circle cx="140" cy="30" r="240" fill="url(#leftGlow)"/>
-
-    <!-- Top highlight accent line -->
     <rect x="0" y="1" width="1200" height="2" fill="url(#accentLine)"/>
 
-    <!-- Corner HUD brackets -->
     <path d="M 18 32 L 18 18 L 32 18 M 1168 18 L 1182 18 L 1182 32 M 18 268 L 18 282 L 32 282 M 1168 282 L 1182 282 L 1182 268"
           fill="none" stroke="#0284C7" stroke-width="1.4" opacity="0.45"/>
 
     <!-- Top status pill -->
-    <rect x="48" y="33" width="388" height="26" rx="13" fill="#EFF4FA" stroke="#D8E2EE" stroke-width="1"/>
-    <circle class="status-halo" cx="65" cy="46" r="4" fill="none" stroke="#059669" stroke-width="1.2"/>
-    <circle class="status-dot" cx="65" cy="46" r="3.8" fill="#059669"/>
-    <text x="79" y="50" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#475569">ONLINE  ·  NANJING, CN  ·  NAU SMART AG</text>
+    <rect x="48" y="32" width="414" height="28" rx="14" fill="#EEF3F9" stroke="#D8E2EE" stroke-width="1"/>
+    <g transform="translate(66, 46)">
+      <circle class="status-halo" cx="0" cy="0" r="4" fill="none" stroke="#059669" stroke-width="1.2"/>
+      <circle class="status-dot" cx="0" cy="0" r="3.8" fill="#059669"/>
+    </g>
+    <text x="80" y="50.5" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.8" font-weight="600" letter-spacing="0.8" fill="#334155">ONLINE  ·  NANJING, CN  ·  NAU SMART AG</text>
 
     <!-- Top right HUD tag -->
-    <text x="1152" y="47" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.2" fill="#64748B">NODE // YUANYUANMA03  ·  REV.2026</text>
+    <text x="1152" y="48" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.8" font-weight="500" letter-spacing="1.1" fill="#64748B">NODE // YUANYUANMA03  ·  REV.2026</text>
 
     <!-- Main display title -->
     <text x="48" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6" fill="url(#titleGrad)">YUANYUAN MA</text>
 
     <!-- Handle + blinking cursor -->
-    <text x="50" y="170" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="0.4" fill="#0284C7">// yuanyuan.exe</text>
-    <rect class="cursor" x="214" y="155" width="9" height="17" rx="1.5" fill="#059669"/>
+    <text x="50" y="170" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="17.5" font-weight="600" letter-spacing="0.4" fill="#0284C7">// yuanyuan.exe</text>
+    <rect class="cursor" x="218" y="154" width="9" height="18" rx="1.5" fill="#059669"/>
 
     <!-- Tagline -->
-    <text x="50" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#475569">Building AI agents, developer tools &amp; scientific software.</text>
+    <text x="50" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400" fill="#334155">Building AI agents, developer tools &amp; scientific software.</text>
 
     <!-- Capability pills -->
     
-    <g transform="translate(48, 238)">
-      <rect x="0" y="0" width="212" height="30" rx="7" fill="#EFF4FA" stroke="#D8E2EE" stroke-width="1"/>
-      <circle cx="16" cy="15" r="3.5" fill="#0284C7"/>
-      <text x="29" y="19" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6" fill="#475569">AI AGENTS &amp; HARNESSES</text>
+    <g transform="translate(48, 236)">
+      <rect x="0" y="0" width="226" height="32" rx="7" fill="#EEF3F9" stroke="#D8E2EE" stroke-width="1"/>
+      <circle cx="16" cy="16" r="3.8" fill="#0284C7"/>
+      <text x="30" y="20.5" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.8" font-weight="600" letter-spacing="0.5" fill="#334155">AI AGENTS &amp; HARNESSES</text>
     </g>
-    <g transform="translate(272, 238)">
-      <rect x="0" y="0" width="220" height="30" rx="7" fill="#EFF4FA" stroke="#D8E2EE" stroke-width="1"/>
-      <circle cx="16" cy="15" r="3.5" fill="#059669"/>
-      <text x="29" y="19" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6" fill="#475569">CROP SIMULATION &amp; AI4S</text>
+    <g transform="translate(286, 236)">
+      <rect x="0" y="0" width="234" height="32" rx="7" fill="#EEF3F9" stroke="#D8E2EE" stroke-width="1"/>
+      <circle cx="16" cy="16" r="3.8" fill="#059669"/>
+      <text x="30" y="20.5" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.8" font-weight="600" letter-spacing="0.5" fill="#334155">CROP SIMULATION &amp; AI4S</text>
     </g>
-    <g transform="translate(504, 238)">
-      <rect x="0" y="0" width="214" height="30" rx="7" fill="#EFF4FA" stroke="#D8E2EE" stroke-width="1"/>
-      <circle cx="16" cy="15" r="3.5" fill="#7C3AED"/>
-      <text x="29" y="19" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6" fill="#475569">LOCAL LLMS &amp; HARDWARE</text>
+    <g transform="translate(532, 236)">
+      <rect x="0" y="0" width="226" height="32" rx="7" fill="#EEF3F9" stroke="#D8E2EE" stroke-width="1"/>
+      <circle cx="16" cy="16" r="3.8" fill="#7C3AED"/>
+      <text x="30" y="20.5" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.8" font-weight="600" letter-spacing="0.5" fill="#334155">LOCAL LLMS &amp; HARDWARE</text>
     </g>
 
-    <!-- Right-side Orbital Telemetry Core -->
-    <g>
-      <!-- Outer faint crosshair -->
-      <line x1="864" y1="168" x2="1104" y2="168" stroke="#D8E2EE" stroke-width="1" stroke-dasharray="3 6"/>
-      <line x1="984" y1="66" x2="984" y2="270" stroke="#D8E2EE" stroke-width="1" stroke-dasharray="3 6"/>
+    <!-- Right-side Orbital Telemetry Core centered at (984, 168) -->
+    <g transform="translate(984, 168)">
+      <line x1="-120" y1="0" x2="120" y2="0" stroke="#D8E2EE" stroke-width="1" stroke-dasharray="3 6"/>
+      <line x1="0" y1="-102" x2="0" y2="102" stroke="#D8E2EE" stroke-width="1" stroke-dasharray="3 6"/>
 
-      <!-- Rotating outer dashed telemetry ring -->
       <g class="ring-outer">
-        <circle cx="984" cy="168" r="96" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-dasharray="14 10 3 10" opacity="0.48"/>
+        <circle cx="0" cy="0" r="96" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-dasharray="14 10 3 10" opacity="0.48"/>
       </g>
 
-      <!-- Counter-rotating mid precision ring -->
       <g class="ring-mid">
-        <circle cx="984" cy="168" r="66" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="38 20 12 20" opacity="0.65"/>
-        <line x1="1058.0" y1="168.0" x2="1066.0" y2="168.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="1058.4" y1="187.9" x2="1063.2" y2="189.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1048.1" y1="205.0" x2="1055.0" y2="209.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1038.4" y1="222.4" x2="1042.0" y2="226.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1021.0" y1="232.1" x2="1025.0" y2="239.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1003.9" y1="242.4" x2="1005.2" y2="247.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="984.0" y1="242.0" x2="984.0" y2="250.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="964.1" y1="242.4" x2="962.8" y2="247.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="947.0" y1="232.1" x2="943.0" y2="239.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="929.6" y1="222.4" x2="926.0" y2="226.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="919.9" y1="205.0" x2="913.0" y2="209.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="909.6" y1="187.9" x2="904.8" y2="189.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="910.0" y1="168.0" x2="902.0" y2="168.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="909.6" y1="148.1" x2="904.8" y2="146.8" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="919.9" y1="131.0" x2="913.0" y2="127.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="929.6" y1="113.6" x2="926.0" y2="110.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="947.0" y1="103.9" x2="943.0" y2="97.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="964.1" y1="93.6" x2="962.8" y2="88.8" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="984.0" y1="94.0" x2="984.0" y2="86.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="1003.9" y1="93.6" x2="1005.2" y2="88.8" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1021.0" y1="103.9" x2="1025.0" y2="97.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1038.4" y1="113.6" x2="1042.0" y2="110.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1048.1" y1="131.0" x2="1055.0" y2="127.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="1058.4" y1="148.1" x2="1063.2" y2="146.8" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/>
+        <circle cx="0" cy="0" r="66" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="38 20 12 20" opacity="0.65"/>
+        <line x1="74.0" y1="0.0" x2="82.0" y2="0.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="74.4" y1="19.9" x2="79.2" y2="21.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="64.1" y1="37.0" x2="71.0" y2="41.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="54.4" y1="54.4" x2="58.0" y2="58.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="37.0" y1="64.1" x2="41.0" y2="71.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="19.9" y1="74.4" x2="21.2" y2="79.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="0.0" y1="74.0" x2="0.0" y2="82.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="-19.9" y1="74.4" x2="-21.2" y2="79.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-37.0" y1="64.1" x2="-41.0" y2="71.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-54.4" y1="54.4" x2="-58.0" y2="58.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-64.1" y1="37.0" x2="-71.0" y2="41.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-74.4" y1="19.9" x2="-79.2" y2="21.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-74.0" y1="0.0" x2="-82.0" y2="0.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="-74.4" y1="-19.9" x2="-79.2" y2="-21.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-64.1" y1="-37.0" x2="-71.0" y2="-41.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-54.4" y1="-54.4" x2="-58.0" y2="-58.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-37.0" y1="-64.1" x2="-41.0" y2="-71.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-19.9" y1="-74.4" x2="-21.2" y2="-79.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="-0.0" y1="-74.0" x2="-0.0" y2="-82.0" stroke="#0284C7" stroke-width="1.2" opacity="0.55"/><line x1="19.9" y1="-74.4" x2="21.2" y2="-79.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="37.0" y1="-64.1" x2="41.0" y2="-71.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="54.4" y1="-54.4" x2="58.0" y2="-58.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="64.1" y1="-37.0" x2="71.0" y2="-41.0" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/><line x1="74.4" y1="-19.9" x2="79.2" y2="-21.2" stroke="#0284C7" stroke-width="1.2" opacity="0.22"/>
       </g>
 
-      <!-- Inner static track -->
-      <circle cx="984" cy="168" r="45" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="45" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
 
-      <!-- Orbiting satellite node A -->
       <g class="orbit-a">
-        <circle cx="1080" cy="168" r="4.5" fill="#0284C7"/>
-        <circle cx="1080" cy="168" r="9" fill="#0284C7" opacity="0.22"/>
+        <circle cx="96" cy="0" r="4.5" fill="#0284C7"/>
+        <circle cx="96" cy="0" r="9" fill="#0284C7" opacity="0.22"/>
       </g>
 
-      <!-- Orbiting satellite node B -->
       <g class="orbit-b">
-        <circle cx="939" cy="168" r="3.8" fill="#059669"/>
-        <circle cx="939" cy="168" r="8" fill="#059669" opacity="0.24"/>
+        <circle cx="-45" cy="0" r="3.8" fill="#059669"/>
+        <circle cx="-45" cy="0" r="8" fill="#059669" opacity="0.24"/>
       </g>
 
-      <!-- Central Hex Core -->
-      <polygon points="1006.5,155.0 1006.5,181.0 984.0,194.0 961.5,181.0 961.5,155.0 984.0,142.0" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
-      <polygon class="hex-core" points="996.1,161.0 996.1,175.0 984.0,182.0 971.9,175.0 971.9,161.0 984.0,154.0" fill="#0284C7" fill-opacity="0.16" stroke="#059669" stroke-width="1.4"/>
-      <circle cx="984" cy="168" r="3.5" fill="#059669"/>
+      <polygon points="22.5,-13.0 22.5,13.0 0.0,26.0 -22.5,13.0 -22.5,-13.0 -0.0,-26.0" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+      <polygon class="hex-core" points="12.1,-7.0 12.1,7.0 0.0,14.0 -12.1,7.0 -12.1,-7.0 -0.0,-14.0" fill="#0284C7" fill-opacity="0.16" stroke="#059669" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="3.5" fill="#059669"/>
 
-      <!-- Orbital telemetry micro-labels -->
-      <text x="1090" y="106" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#64748B">AGENT.OS</text>
-      <text x="1090" y="236" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#64748B">SIM.CORE</text>
-      <text x="876" y="236" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#64748B">CLI.DEV</text>
+      <text x="106" y="-62" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#64748B">AGENT.OS</text>
+      <text x="106" y="68" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#64748B">SIM.CORE</text>
+      <text x="-108" y="68" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#64748B">CLI.DEV</text>
     </g>
   </g>
 
-  <!-- Crisp outer border -->
   <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
 </svg>

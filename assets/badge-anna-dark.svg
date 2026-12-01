@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 32" width="188" height="32" role="img" aria-label="ANNA: AI Companion">
+  <defs>
+    <clipPath id="bClip">
+      <rect x="0.75" y="0.75" width="186.5" height="30.5" rx="7"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bClip)">
+    <rect x="0" y="0" width="62" height="32" fill="#131D31"/>
+    <rect x="62" y="0" width="126" height="32" fill="#0D1320"/>
+    <line x1="62" y1="0" x2="62" y2="32" stroke="#1E2A40" stroke-width="1"/>
+    <circle cx="14" cy="16" r="3.5" fill="#00FF9D"/>
+    <text x="40.0" y="20" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.7" fill="#B4C4D8">ANNA</text>
+    <text x="125.0" y="20" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4" fill="#F0F6FC">AI Companion</text>
+  </g>
+  <rect x="0.75" y="0.75" width="186.5" height="30.5" rx="7" fill="none" stroke="#1E2A40" stroke-width="1.2"/>
+</svg>

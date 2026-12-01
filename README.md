@@ -8,13 +8,13 @@
 
 <br/>
 
-<a href="https://mayuanyuan.top"><img src="https://img.shields.io/badge/WEB-mayuanyuan.top-0D1320?style=for-the-badge&logo=safari&logoColor=00E5FF&labelColor=131D31" alt="Website"/></a>
+<a href="https://mayuanyuan.top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/badge-web-light.svg"><img alt="Website: mayuanyuan.top" src="./assets/badge-web-dark.svg" height="32"></picture></a>
 &nbsp;
-<a href="https://x.com/yuanyuan011x"><img src="https://img.shields.io/badge/@yuanyuan011x-0D1320?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=131D31" alt="X"/></a>
+<a href="https://x.com/yuanyuan011x"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/badge-x-light.svg"><img alt="X: @yuanyuan011x" src="./assets/badge-x-dark.svg" height="32"></picture></a>
 &nbsp;
-<a href="https://anna.mayuanyuan.top"><img src="https://img.shields.io/badge/ANNA-AI%20Companion-0D1320?style=for-the-badge&logo=githubcopilot&logoColor=00FF9D&labelColor=131D31" alt="Anna"/></a>
+<a href="https://anna.mayuanyuan.top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-anna-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/badge-anna-light.svg"><img alt="Anna: AI Companion" src="./assets/badge-anna-dark.svg" height="32"></picture></a>
 &nbsp;
-<a href="mailto:yym290552@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Connect-0D1320?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=131D31" alt="Email"/></a>
+<a href="mailto:yym290552@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/badge-email-light.svg"><img alt="Email: Connect" src="./assets/badge-email-dark.svg" height="32"></picture></a>
 
 </div>
 

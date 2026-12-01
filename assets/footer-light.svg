@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Stay Curious Keep Shipping">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Stay Curious Keep Shipping">
   <defs>
     <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#0284C7" stop-opacity="0.7"/>
-      <stop offset="75%" stop-color="#059669" stop-opacity="0.7"/>
+      <stop offset="25%" stop-color="#0284C7" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#059669" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="waveB" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -12,7 +12,7 @@
       <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="footClip">
-      <rect x="1" y="1" width="1198" height="94" rx="14"/>
+      <rect x="1" y="1" width="1198" height="98" rx="14"/>
     </clipPath>
   </defs>
   <style>
@@ -24,13 +24,13 @@
     .wave-anim-slow { animation: drift 14s linear infinite; }
   </style>
   <g clip-path="url(#footClip)">
-    <rect x="1" y="1" width="1198" height="94" fill="#FFFFFF"/>
-    <text x="600" y="34" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#0F172A">STAY CURIOUS  ·  KEEP SHIPPING</text>
-    <text x="600" y="54" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#64748B">MAYUANYUAN.TOP  //  NANJING, CHINA</text>
-    <path class="wave-anim" d="M 0 76 Q 50 66, 100 76 T 200 76 T 300 76 T 400 76 T 500 76 T 600 76 T 700 76 T 800 76 T 900 76 T 1000 76 T 1100 76 T 1200 76 T 1300 76 T 1400 76"
+    <rect x="1" y="1" width="1198" height="98" fill="#FFFFFF"/>
+    <text x="600" y="36" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="2.6" fill="#0F172A">STAY CURIOUS  ·  KEEP SHIPPING</text>
+    <text x="600" y="57" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#64748B">MAYUANYUAN.TOP  //  NANJING, CHINA</text>
+    <path class="wave-anim" d="M -200 79 Q -150 69, -100 79 T 0 79 T 100 79 T 200 79 T 300 79 T 400 79 T 500 79 T 600 79 T 700 79 T 800 79 T 900 79 T 1000 79 T 1100 79 T 1200 79 T 1300 79 T 1400 79 T 1500 79 T 1600 79"
           fill="none" stroke="url(#waveA)" stroke-width="1.6"/>
-    <path class="wave-anim-slow" d="M 0 80 Q 50 88, 100 80 T 200 80 T 300 80 T 400 80 T 500 80 T 600 80 T 700 80 T 800 80 T 900 80 T 1000 80 T 1100 80 T 1200 80 T 1300 80 T 1400 80"
+    <path class="wave-anim-slow" d="M -200 83 Q -150 91, -100 83 T 0 83 T 100 83 T 200 83 T 300 83 T 400 83 T 500 83 T 600 83 T 700 83 T 800 83 T 900 83 T 1000 83 T 1100 83 T 1200 83 T 1300 83 T 1400 83 T 1500 83 T 1600 83"
           fill="none" stroke="url(#waveB)" stroke-width="1.3"/>
   </g>
-  <rect x="1" y="1" width="1198" height="94" rx="14" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1198" height="98" rx="14" fill="none" stroke="#D8E2EE" stroke-width="1.2"/>
 </svg>
