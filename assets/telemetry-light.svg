@@ -74,53 +74,53 @@
 
   <circle class="pulse" cx="680" cy="27" r="4" fill="#0284C7"/>
   <text x="694" y="31" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#0F172A">LIVE GITHUB TELEMETRY</text>
-  <text x="1174" y="31" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">SYNC 2026-12-08</text>
+  <text x="1174" y="31" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">SYNC 2026-12-09</text>
   <line x1="674" y1="48" x2="1174" y2="48" stroke="#E2EAF2" stroke-width="1"/>
 
   
     <g transform="translate(674, 64)">
       <rect x="0" y="0" width="244" height="58" rx="10" fill="#F3F6FA" stroke="#E2EAF2" stroke-width="1"/>
       <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#64748B">CONTRIBUTIONS (1Y)</text>
-      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#059669">1,182</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#059669">1,236</text>
     </g>
     <g transform="translate(930, 64)">
       <rect x="0" y="0" width="244" height="58" rx="10" fill="#F3F6FA" stroke="#E2EAF2" stroke-width="1"/>
       <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#64748B">TOTAL STARS</text>
-      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0284C7">170</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0284C7">175</text>
     </g>
     <g transform="translate(674, 132)">
       <rect x="0" y="0" width="244" height="58" rx="10" fill="#F3F6FA" stroke="#E2EAF2" stroke-width="1"/>
       <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#64748B">PUBLIC REPOS</text>
-      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0F172A">35</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0F172A">40</text>
     </g>
     <g transform="translate(930, 132)">
       <rect x="0" y="0" width="244" height="58" rx="10" fill="#F3F6FA" stroke="#E2EAF2" stroke-width="1"/>
       <text x="16" y="21" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.6" fill="#64748B">PULL REQUESTS (1Y)</text>
-      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#7C3AED">103</text>
+      <text x="16" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#7C3AED">115</text>
     </g>
 
   <text x="674" y="213" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.7" fill="#64748B">ACTIVITY PULSE · LAST 24 WEEKS</text>
   <text x="1174" y="213" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#0284C7">PEAK 145/WK</text>
   <rect x="674" y="222" width="500" height="56" rx="8" fill="#F3F6FA" stroke="#E2EAF2" stroke-width="1"/>
   <line x1="680" y1="274" x2="1168" y2="274" stroke="#D8E2EE" stroke-width="1" stroke-dasharray="2 4"/>
-  <path d="M 676.0 270.0 C 686.8 270.0, 686.8 270.0, 697.6 270.0 C 708.3 270.0, 708.3 269.2, 719.1 269.2 C 729.9 269.2, 729.9 252.1, 740.7 252.1 C 751.5 252.1, 751.5 270.0, 762.3 270.0 C 773.0 270.0, 773.0 269.4, 783.8 269.4 C 794.6 269.4, 794.6 264.8, 805.4 264.8 C 816.2 264.8, 816.2 266.1, 827.0 266.1 C 837.7 266.1, 837.7 269.7, 848.5 269.7 C 859.3 269.7, 859.3 269.4, 870.1 269.4 C 880.9 269.4, 880.9 252.3, 891.7 252.3 C 902.4 252.3, 902.4 258.7, 913.2 258.7 C 924.0 258.7, 924.0 248.5, 934.8 248.5 C 945.6 248.5, 945.6 264.8, 956.3 264.8 C 967.1 264.8, 967.1 266.1, 977.9 266.1 C 988.7 266.1, 988.7 257.9, 999.5 257.9 C 1010.3 257.9, 1010.3 249.3, 1021.0 249.3 C 1031.8 249.3, 1031.8 258.1, 1042.6 258.1 C 1053.4 258.1, 1053.4 230.0, 1064.2 230.0 C 1075.0 230.0, 1075.0 266.7, 1085.7 266.7 C 1096.5 266.7, 1096.5 265.6, 1107.3 265.6 C 1118.1 265.6, 1118.1 261.2, 1128.9 261.2 C 1139.7 261.2, 1139.7 264.5, 1150.4 264.5 C 1161.2 264.5, 1161.2 269.2, 1172.0 269.2 L 1172.0 274.0 L 676.0 274.0 Z" fill="url(#sparkFill)"/>
-  <path d="M 676.0 270.0 C 686.8 270.0, 686.8 270.0, 697.6 270.0 C 708.3 270.0, 708.3 269.2, 719.1 269.2 C 729.9 269.2, 729.9 252.1, 740.7 252.1 C 751.5 252.1, 751.5 270.0, 762.3 270.0 C 773.0 270.0, 773.0 269.4, 783.8 269.4 C 794.6 269.4, 794.6 264.8, 805.4 264.8 C 816.2 264.8, 816.2 266.1, 827.0 266.1 C 837.7 266.1, 837.7 269.7, 848.5 269.7 C 859.3 269.7, 859.3 269.4, 870.1 269.4 C 880.9 269.4, 880.9 252.3, 891.7 252.3 C 902.4 252.3, 902.4 258.7, 913.2 258.7 C 924.0 258.7, 924.0 248.5, 934.8 248.5 C 945.6 248.5, 945.6 264.8, 956.3 264.8 C 967.1 264.8, 967.1 266.1, 977.9 266.1 C 988.7 266.1, 988.7 257.9, 999.5 257.9 C 1010.3 257.9, 1010.3 249.3, 1021.0 249.3 C 1031.8 249.3, 1031.8 258.1, 1042.6 258.1 C 1053.4 258.1, 1053.4 230.0, 1064.2 230.0 C 1075.0 230.0, 1075.0 266.7, 1085.7 266.7 C 1096.5 266.7, 1096.5 265.6, 1107.3 265.6 C 1118.1 265.6, 1118.1 261.2, 1128.9 261.2 C 1139.7 261.2, 1139.7 264.5, 1150.4 264.5 C 1161.2 264.5, 1161.2 269.2, 1172.0 269.2" fill="none" stroke="url(#sparkStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle class="pulse" cx="1172.0" cy="269.2" r="4" fill="#059669"/>
-  <circle cx="1172.0" cy="269.2" r="8" fill="#059669" opacity="0.22"/>
+  <path d="M 676.0 268.9 C 686.8 268.9, 686.8 270.0, 697.6 270.0 C 708.3 270.0, 708.3 269.2, 719.1 269.2 C 729.9 269.2, 729.9 252.1, 740.7 252.1 C 751.5 252.1, 751.5 270.0, 762.3 270.0 C 773.0 270.0, 773.0 269.4, 783.8 269.4 C 794.6 269.4, 794.6 264.8, 805.4 264.8 C 816.2 264.8, 816.2 266.1, 827.0 266.1 C 837.7 266.1, 837.7 258.4, 848.5 258.4 C 859.3 258.4, 859.3 269.4, 870.1 269.4 C 880.9 269.4, 880.9 251.0, 891.7 251.0 C 902.4 251.0, 902.4 258.4, 913.2 258.4 C 924.0 258.4, 924.0 248.5, 934.8 248.5 C 945.6 248.5, 945.6 264.8, 956.3 264.8 C 967.1 264.8, 967.1 266.1, 977.9 266.1 C 988.7 266.1, 988.7 257.9, 999.5 257.9 C 1010.3 257.9, 1010.3 249.3, 1021.0 249.3 C 1031.8 249.3, 1031.8 258.4, 1042.6 258.4 C 1053.4 258.4, 1053.4 230.0, 1064.2 230.0 C 1075.0 230.0, 1075.0 266.7, 1085.7 266.7 C 1096.5 266.7, 1096.5 265.6, 1107.3 265.6 C 1118.1 265.6, 1118.1 261.2, 1128.9 261.2 C 1139.7 261.2, 1139.7 264.5, 1150.4 264.5 C 1161.2 264.5, 1161.2 268.6, 1172.0 268.6 L 1172.0 274.0 L 676.0 274.0 Z" fill="url(#sparkFill)"/>
+  <path d="M 676.0 268.9 C 686.8 268.9, 686.8 270.0, 697.6 270.0 C 708.3 270.0, 708.3 269.2, 719.1 269.2 C 729.9 269.2, 729.9 252.1, 740.7 252.1 C 751.5 252.1, 751.5 270.0, 762.3 270.0 C 773.0 270.0, 773.0 269.4, 783.8 269.4 C 794.6 269.4, 794.6 264.8, 805.4 264.8 C 816.2 264.8, 816.2 266.1, 827.0 266.1 C 837.7 266.1, 837.7 258.4, 848.5 258.4 C 859.3 258.4, 859.3 269.4, 870.1 269.4 C 880.9 269.4, 880.9 251.0, 891.7 251.0 C 902.4 251.0, 902.4 258.4, 913.2 258.4 C 924.0 258.4, 924.0 248.5, 934.8 248.5 C 945.6 248.5, 945.6 264.8, 956.3 264.8 C 967.1 264.8, 967.1 266.1, 977.9 266.1 C 988.7 266.1, 988.7 257.9, 999.5 257.9 C 1010.3 257.9, 1010.3 249.3, 1021.0 249.3 C 1031.8 249.3, 1031.8 258.4, 1042.6 258.4 C 1053.4 258.4, 1053.4 230.0, 1064.2 230.0 C 1075.0 230.0, 1075.0 266.7, 1085.7 266.7 C 1096.5 266.7, 1096.5 265.6, 1107.3 265.6 C 1118.1 265.6, 1118.1 261.2, 1128.9 261.2 C 1139.7 261.2, 1139.7 264.5, 1150.4 264.5 C 1161.2 264.5, 1161.2 268.6, 1172.0 268.6" fill="none" stroke="url(#sparkStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="pulse" cx="1172.0" cy="268.6" r="4" fill="#059669"/>
+  <circle cx="1172.0" cy="268.6" r="8" fill="#059669" opacity="0.22"/>
 
   <text x="674" y="301" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="0.7" fill="#64748B">LANGUAGE FOOTPRINT (REPO-BALANCED)</text>
   <g clip-path="url(#langBarClip)">
-    <rect x="674.0" y="310" width="262.0" height="9" fill="#3B82F6"/><rect x="936.0" y="310" width="84.5" height="9" fill="#06B6D4"/><rect x="1020.5" y="310" width="65.5" height="9" fill="#EAB308"/><rect x="1086.0" y="310" width="28.0" height="9" fill="#EC4899"/><rect x="1114.0" y="310" width="60.0" height="9" fill="#8B5CF6"/>
+    <rect x="674.0" y="310" width="247.5" height="9" fill="#3B82F6"/><rect x="921.5" y="310" width="115.0" height="9" fill="#06B6D4"/><rect x="1036.5" y="310" width="61.5" height="9" fill="#EAB308"/><rect x="1098.0" y="310" width="24.0" height="9" fill="#EC4899"/><rect x="1122.0" y="310" width="52.0" height="9" fill="#8B5CF6"/>
   </g>
   
     <circle cx="678.0" cy="340" r="3.8" fill="#3B82F6"/>
-    <text x="686.0" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">Python <tspan fill="#64748B">52%</tspan></text>
+    <text x="686.0" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">Python <tspan fill="#64748B">50%</tspan></text>
     <circle cx="774.0" cy="340" r="3.8" fill="#06B6D4"/>
-    <text x="782.0" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">TypeScript <tspan fill="#64748B">17%</tspan></text>
+    <text x="782.0" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">TypeScript <tspan fill="#64748B">23%</tspan></text>
     <circle cx="897.2" cy="340" r="3.8" fill="#EAB308"/>
-    <text x="905.2" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">JavaScript <tspan fill="#64748B">13%</tspan></text>
+    <text x="905.2" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">JavaScript <tspan fill="#64748B">12%</tspan></text>
     <circle cx="1020.4" cy="340" r="3.8" fill="#EC4899"/>
-    <text x="1028.4" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">C/C++ <tspan fill="#64748B">6%</tspan></text>
+    <text x="1028.4" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">C/C++ <tspan fill="#64748B">5%</tspan></text>
     <circle cx="1102.8" cy="340" r="3.8" fill="#8B5CF6"/>
-    <text x="1110.8" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">Other <tspan fill="#64748B">12%</tspan></text>
+    <text x="1110.8" y="344" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="500" fill="#334155">Other <tspan fill="#64748B">10%</tspan></text>
 </svg>
