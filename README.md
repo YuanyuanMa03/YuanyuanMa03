@@ -2,7 +2,7 @@
   <a href="https://mayuanyuan.top/"><img src="./assets/wordmark.svg" width="192" height="18" alt="yuanyuan.exe"></a>
 </p>
 
-<p align="center">保持好奇，也保留一点奇怪。</p>
+<p align="center">Steady steps take you far. Stay&nbsp;true&nbsp;to&nbsp;yourself.</p>
 
 <p align="center">
   <samp>
